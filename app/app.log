@@ -1,0 +1,56 @@
+2026-02-23 01:12:09,636 | INFO | db.py: 19 | Initializing Database
+2026-02-23 01:12:37,247 | INFO | db.py: 40 | Attempting to create user: abc@gmail.com
+2026-02-23 01:12:37,275 | INFO | db.py: 57 | User created successfully: abc@gmail.com
+2026-02-23 01:12:44,468 | DEBUG | db.py: 90 | Fetching users sorted ASC
+2026-02-23 01:14:27,376 | INFO | db.py: 66 | Login attempt: aa@fmail.com
+2026-02-23 01:14:27,384 | INFO | db.py: 81 | Login successful :aa@fmail.com
+2026-02-23 01:14:33,128 | DEBUG | db.py: 90 | Fetching users sorted ASC
+2026-02-23 01:14:40,542 | DEBUG | db.py: 90 | Fetching users sorted DESC
+2026-02-23 01:26:25,034 | INFO | db.py: 20 | Initializing Database
+2026-02-23 01:26:34,110 | DEBUG | db.py: 97 | Fetching users sorted ASC
+2026-02-23 01:27:04,755 | INFO | db.py: 41 | Attempting to create user: aadfdj
+2026-02-23 01:27:04,756 | WARNING | db.py: 46 | Email validation failed
+2026-02-23 01:27:28,873 | INFO | db.py: 41 | Attempting to create user: ee@gmail.com
+2026-02-23 01:27:28,912 | INFO | db.py: 64 | User created successfully: ee@gmail.com
+2026-02-23 01:39:23,999 | INFO | db.py: 20 | Initializing Database
+2026-02-23 02:02:39,839 | INFO | db.py: 20 | Initializing Database
+2026-02-23 02:03:05,867 | INFO | db.py: 126 | Updating user ID: 3
+2026-02-23 02:04:22,805 | INFO | db.py: 126 | Updating user ID: 5
+2026-02-23 02:19:29,636 | INFO | db.py: 20 | Initializing Database
+2026-02-23 02:43:00,195 | INFO | db.py: 20 | Initializing Database
+2026-02-23 03:05:16,741 | INFO | db.py: 21 | Initializing Database
+2026-02-23 03:05:38,216 | INFO | db.py: 55 | Attempting to create user: qqq@gmail.com
+2026-02-23 03:05:38,264 | INFO | db.py: 81 | User created successfully: qqq@gmail.com
+2026-02-23 03:06:32,267 | INFO | db.py: 159 | Updating user ID: 1
+2026-02-23 03:21:11,272 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:04:31,268 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:06:48,445 | INFO | db.py: 90 | Login attempt: rrr@gmail.com
+2026-02-23 05:06:48,449 | WARNING | db.py: 107 | Login failed: rrr@gmail.com
+2026-02-23 05:07:16,490 | INFO | db.py: 55 | Attempting to create user: om@gmail.com
+2026-02-23 05:07:16,542 | INFO | db.py: 81 | User created successfully: om@gmail.com
+2026-02-23 05:07:39,301 | INFO | db.py: 90 | Login attempt: om@gmail.com
+2026-02-23 05:07:39,304 | INFO | db.py: 105 | Login successful :om@gmail.com
+2026-02-23 05:50:53,390 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:51:04,785 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:53:47,634 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:53:47,672 | WARNING | db.py: 48 | Adding created_at column
+2026-02-23 05:53:52,864 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:53:52,868 | WARNING | db.py: 48 | Adding created_at column
+2026-02-23 05:54:04,624 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:54:04,631 | WARNING | db.py: 48 | Adding created_at column
+2026-02-23 05:54:04,734 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:54:04,734 | WARNING | db.py: 48 | Adding created_at column
+2026-02-23 05:54:36,911 | INFO | db.py: 21 | Initializing Database
+2026-02-23 05:54:36,914 | WARNING | db.py: 48 | Adding created_at column
+2026-02-23 06:01:45,716 | INFO | db.py: 21 | Initializing Database
+2026-02-23 06:07:53,462 | INFO | db.py: 21 | Initializing Database
+2026-02-23 23:18:08,880 | INFO | db.py: 21 | Initializing Database
+2026-02-24 01:51:40,574 | INFO | db.py: 22 | Initializing Database
+2026-02-24 01:52:00,125 | WARNING | db.py: 157 | Deleting user ID: 3
+2026-02-25 00:30:54,161 | INFO | db.py: 22 | Initializing Database
+2026-02-25 00:32:21,921 | INFO | db.py: 68 | Attempting to create user: loki@gmail.com
+2026-02-25 00:32:21,958 | INFO | db.py: 94 | User created successfully: loki@gmail.com
+2026-02-25 00:34:12,454 | INFO | db.py: 180 | Updating user ID: 4
+2026-02-25 00:35:44,330 | INFO | db.py: 103 | Login attempt: lokievans@gmail.com
+2026-02-25 00:35:44,332 | INFO | db.py: 118 | Login successful :lokievans@gmail.com
+2026-02-25 00:36:41,360 | WARNING | db.py: 165 | Deleting user ID: 4
